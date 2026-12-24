@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <radialGradient id="blue" cx="0" cy="0" r="1" gradientTransform="translate(420 470) rotate(12) scale(520 330)">
+      <stop stop-color="#78CAD8" stop-opacity="0.26"/><stop offset="1" stop-color="#78CAD8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet" cx="0" cy="0" r="1" gradientTransform="translate(1040 430) rotate(-8) scale(520 330)">
+      <stop stop-color="#B59BEA" stop-opacity="0.24"/><stop offset="1" stop-color="#B59BEA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rose" cx="0" cy="0" r="1" gradientTransform="translate(1260 700) rotate(8) scale(430 260)">
+      <stop stop-color="#FF91A8" stop-opacity="0.20"/><stop offset="1" stop-color="#FF91A8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#78CAD8" stop-opacity="0.24"/><stop offset="0.55" stop-color="#B59BEA" stop-opacity="0.18"/><stop offset="1" stop-color="#FF91A8" stop-opacity="0.20"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#blue)"/><rect width="1600" height="900" fill="url(#violet)"/><rect width="1600" height="900" fill="url(#rose)"/>
+  <g opacity="0.52">
+    <g transform="translate(760 430)">
+      <path d="M-16-2C-116-126-270-172-342-82C-398-12-328 82-202 92C-118 99-50 50-16-2Z" fill="url(#wing)"/>
+      <path d="M16-2C116-126 270-172 342-82C398-12 328 82 202 92C118 99 50 50 16-2Z" fill="url(#wing)"/>
+      <ellipse cx="0" cy="45" rx="9" ry="72" fill="#252640" opacity="0.12"/>
+    </g>
+    <g transform="translate(350 580) rotate(-14) scale(.46)">
+      <path d="M-10-4C-84-118-205-145-250-62C-274-18-220 64-118 66C-58 68-24 34-10-4Z" fill="url(#wing)"/>
+      <path d="M10-4C84-118 205-145 250-62C274-18 220 64 118 66C58 68 24 34 10-4Z" fill="url(#wing)"/>
+    </g>
+    <g transform="translate(1240 300) rotate(16) scale(.38)">
+      <path d="M-10-4C-84-118-205-145-250-62C-274-18-220 64-118 66C-58 68-24 34-10-4Z" fill="url(#wing)"/>
+      <path d="M10-4C84-118 205-145 250-62C274-18 220 64 118 66C58 68 24 34 10-4Z" fill="url(#wing)"/>
+    </g>
+  </g>
+  <g fill="#252640" opacity="0.10"><circle cx="280" cy="250" r="5"/><circle cx="1320" cy="620" r="5"/><circle cx="1160" cy="180" r="4"/></g>
+</svg>

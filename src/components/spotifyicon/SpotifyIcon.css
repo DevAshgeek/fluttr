@@ -1,0 +1,17 @@
+.spotify-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border-radius: 50%;
+  background-color: var(--spotify-green);
+  transition: background-color 0.2s ease;
+}
+
+.spotify-icon-img {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: auto;
+}

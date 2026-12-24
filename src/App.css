@@ -1,0 +1,79 @@
+:root {
+  --app-bg: #efedf7;
+  --surface: #fffdfb;
+  --surface-soft: #f7f3fb;
+  --ink: #28253f;
+  --muted: #77738d;
+  --accent: #a56dc9;
+  --accent-soft: #eee5f8;
+  --melody: #ff91a8;
+  --butterfly: #83c9d8;
+  --flow: #d8b4f5;
+  --dark-01: #252640;
+  --line: rgba(37, 34, 58, 0.1);
+  --shadow: 0 24px 64px rgba(69, 58, 105, 0.16);
+  --page-base: #eceaf4;
+}
+
+:root.dark-theme {
+  --app-bg: #090a12;
+  --surface: #11131e;
+  --surface-soft: #1a1d2b;
+  --ink: #f7f5ff;
+  --muted: #a7a7ba;
+  --accent: #c59af2;
+  --accent-soft: #3a304a;
+  --melody: #ff91a8;
+  --butterfly: #78cad8;
+  --flow: #a9a3ed;
+  --dark-01: #252640;
+  --line: rgba(255, 255, 255, 0.08);
+  --shadow: 0 28px 72px rgba(0, 0, 0, 0.58);
+  --page-base: #090a12;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background:
+    linear-gradient(rgba(248, 248, 253, 0.8), rgba(248, 248, 253, 0.8)),
+    url("./assets/butterfly-flow.svg") center / cover fixed no-repeat,
+    var(--page-base);
+  background-attachment: fixed;
+}
+
+:root.dark-theme body {
+  background:
+    linear-gradient(rgba(9, 10, 18, 0.8), rgba(9, 10, 18, 0.8)),
+    url("./assets/butterfly-flow.svg") center / cover fixed no-repeat,
+    var(--page-base);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+#root {
+  width: 100%;
+  min-height: 100svh;
+}
+
+@media (max-width: 760px) {
+  body {
+    background:
+      linear-gradient(rgba(248, 248, 253, 0.8), rgba(248, 248, 253, 0.8)),
+      url("./assets/butterfly-flow-mobile.svg") center / cover fixed no-repeat,
+      var(--page-base);
+  }
+
+  :root.dark-theme body {
+    background:
+      linear-gradient(rgba(9, 10, 18, 0.8), rgba(9, 10, 18, 0.8)),
+      url("./assets/butterfly-flow-mobile.svg") center / cover fixed no-repeat,
+      var(--page-base);
+  }
+}

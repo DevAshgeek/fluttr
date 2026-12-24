@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600" fill="none">
+  <defs>
+    <radialGradient id="blue" cx="0" cy="0" r="1" gradientTransform="translate(220 520) rotate(8) scale(390 510)"><stop stop-color="#78CAD8" stop-opacity="0.22"/><stop offset="1" stop-color="#78CAD8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="violet" cx="0" cy="0" r="1" gradientTransform="translate(650 900) rotate(-10) scale(420 560)"><stop stop-color="#B59BEA" stop-opacity="0.24"/><stop offset="1" stop-color="#B59BEA" stop-opacity="0"/></radialGradient>
+    <radialGradient id="rose" cx="0" cy="0" r="1" gradientTransform="translate(520 1320) rotate(10) scale(360 420)"><stop stop-color="#FF91A8" stop-opacity="0.18"/><stop offset="1" stop-color="#FF91A8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#78CAD8" stop-opacity="0.20"/><stop offset="0.55" stop-color="#B59BEA" stop-opacity="0.18"/><stop offset="1" stop-color="#FF91A8" stop-opacity="0.20"/></linearGradient>
+  </defs>
+  <rect width="900" height="1600" fill="url(#blue)"/><rect width="900" height="1600" fill="url(#violet)"/><rect width="900" height="1600" fill="url(#rose)"/>
+  <g opacity="0.44">
+    <g transform="translate(450 620)">
+      <path d="M-12-2C-90-104-224-148-282-70C-326-12-268 66-166 74C-98 80-40 42-12-2Z" fill="url(#wing)"/>
+      <path d="M12-2C90-104 224-148 282-70C326-12 268 66 166 74C98 80 40 42 12-2Z" fill="url(#wing)"/>
+      <ellipse cx="0" cy="38" rx="7" ry="58" fill="#252640" opacity="0.10"/>
+    </g>
+    <g transform="translate(180 1060) rotate(-18) scale(.38)"><path d="M-10-4C-84-118-205-145-250-62C-274-18-220 64-118 66C-58 68-24 34-10-4Z" fill="url(#wing)"/><path d="M10-4C84-118 205-145 250-62C274-18 220 64 118 66C58 68 24 34 10-4Z" fill="url(#wing)"/></g>
+    <g transform="translate(710 1260) rotate(18) scale(.32)"><path d="M-10-4C-84-118-205-145-250-62C-274-18-220 64-118 66C-58 68-24 34-10-4Z" fill="url(#wing)"/><path d="M10-4C84-118 205-145 250-62C274-18 220 64 118 66C58 68 24 34 10-4Z" fill="url(#wing)"/></g>
+  </g>
+</svg>

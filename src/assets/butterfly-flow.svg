@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="180" y1="80" x2="1420" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#83C9D8" stop-opacity="0.16"/>
+      <stop offset="0.48" stop-color="#C4A4EA" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FF91A8" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="wingA" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#79CAD8" stop-opacity="0.94"/>
+      <stop offset="0.48" stop-color="#A98BDF" stop-opacity="0.90"/>
+      <stop offset="1" stop-color="#FF91A8" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="wingB" x1="1" y1="0" x2="0" y2="1">
+      <stop stop-color="#FF91A8" stop-opacity="0.94"/>
+      <stop offset="0.48" stop-color="#C69BDE" stop-opacity="0.90"/>
+      <stop offset="1" stop-color="#83C9D8" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#252640"/>
+      <stop offset="1" stop-color="#68618F"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)"/>
+
+  <g opacity="0.12" filter="url(#soft)">
+    <ellipse cx="470" cy="430" rx="360" ry="250" fill="#83C9D8"/>
+    <ellipse cx="1140" cy="500" rx="420" ry="300" fill="#FF91A8"/>
+  </g>
+
+  <!-- A calm musical flow weaves beneath the butterflies. -->
+  <g fill="none" stroke="#252640" stroke-width="5" stroke-linecap="round" opacity="0.16">
+    <path d="M80 650C260 548 410 752 590 622C760 500 850 650 1020 538C1170 440 1320 520 1520 370"/>
+    <path d="M150 704C330 620 470 800 650 680C820 568 930 716 1110 600C1260 503 1380 574 1510 480"/>
+  </g>
+  <g fill="#252640" opacity="0.16">
+    <circle cx="590" cy="622" r="9"/><circle cx="1020" cy="538" r="9"/><circle cx="650" cy="680" r="9"/><circle cx="1110" cy="600" r="9"/>
+  </g>
+
+  <!-- Center butterfly: the visual focal point. -->
+  <g transform="translate(800 430)">
+    <g opacity="0.92">
+      <path d="M-18-4C-112-168-292-222-390-104C-454-26-380 98-224 108C-132 114-58 58-18-4Z" fill="url(#wingA)"/>
+      <path d="M18-4C112-168 292-222 390-104C454-26 380 98 224 108C132 114 58 58 18-4Z" fill="url(#wingB)"/>
+      <path d="M-28 18C-118 68-168 174-136 254C-58 236-16 154 2 66Z" fill="url(#wingA)"/>
+      <path d="M28 18C118 68 168 174 136 254C58 236 16 154-2 66Z" fill="url(#wingB)"/>
+    </g>
+    <g opacity="0.76">
+      <rect x="-12" y="-28" width="24" height="142" rx="12" fill="url(#body)"/>
+      <circle cy="-58" r="34" fill="#252640"/>
+      <path d="M-10-82C-44-116-68-124-92-118" stroke="#252640" stroke-width="8" stroke-linecap="round"/>
+      <path d="M10-82C44-116 68-124 92-118" stroke="#252640" stroke-width="8" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Smaller butterflies create an upward, harmonious movement. -->
+  <g transform="translate(310 250) rotate(-18) scale(.62)">
+    <path d="M-10-4C-84-118-205-145-250-62C-274-18-220 64-118 66C-58 68-24 34-10-4Z" fill="url(#wingA)"/>
+    <path d="M10-4C84-118 205-145 250-62C274-18 220 64 118 66C58 68 24 34 10-4Z" fill="url(#wingB)"/>
+    <rect x="-7" y="-18" width="14" height="86" rx="7" fill="url(#body)"/>
+  </g>
+
+  <g transform="translate(1290 238) rotate(16) scale(.52)">
+    <path d="M-10-4C-84-118-205-145-250-62C-274-18-220 64-118 66C-58 68-24 34-10-4Z" fill="url(#wingB)"/>
+    <path d="M10-4C84-118 205-145 250-62C274-18 220 64 118 66C58 68 24 34 10-4Z" fill="url(#wingA)"/>
+    <rect x="-7" y="-18" width="14" height="86" rx="7" fill="url(#body)"/>
+  </g>
+
+  <g transform="translate(1180 690) rotate(24) scale(.34)">
+    <path d="M-10-4C-84-118-205-145-250-62C-274-18-220 64-118 66C-58 68-24 34-10-4Z" fill="url(#wingA)"/>
+    <path d="M10-4C84-118 205-145 250-62C274-18 220 64 118 66C58 68 24 34 10-4Z" fill="url(#wingB)"/>
+    <rect x="-7" y="-18" width="14" height="86" rx="7" fill="url(#body)"/>
+  </g>
+
+  <g fill="#252640" opacity="0.28">
+    <circle cx="500" cy="160" r="7"/><circle cx="1080" cy="150" r="7"/>
+    <circle cx="220" cy="520" r="5"/><circle cx="1380" cy="520" r="5"/>
+  </g>
+</svg>

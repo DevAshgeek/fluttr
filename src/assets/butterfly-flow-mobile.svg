@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600" fill="none">
+  <defs>
+    <linearGradient id="wingA" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#83C9D8" stop-opacity="0.96"/>
+      <stop offset="0.48" stop-color="#B59BEA" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#FF91A8" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="wingB" x1="1" y1="0" x2="0" y2="1">
+      <stop stop-color="#FF91A8" stop-opacity="0.96"/>
+      <stop offset="0.52" stop-color="#C7A4E7" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#83C9D8" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#252640"/>
+      <stop offset="1" stop-color="#7C649E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Musical staff as a gentle vertical rhythm. -->
+  <g fill="none" stroke="#252640" stroke-width="4" stroke-linecap="round" opacity="0.11">
+    <path d="M-80 350C120 238 278 486 470 348C640 226 748 326 980 208"/>
+    <path d="M-60 390C140 278 298 526 490 388C660 266 768 366 1000 248"/>
+    <path d="M-80 1120C130 1000 270 1232 482 1092C664 972 786 1088 980 920"/>
+  </g>
+
+  <!-- Main butterfly: the central melody. -->
+  <g transform="translate(450 430) scale(.82)">
+    <g opacity="0.94">
+      <path d="M-18-4C-112-168-292-222-390-104C-454-26-380 98-224 108C-132 114-58 58-18-4Z" fill="url(#wingA)"/>
+      <path d="M18-4C112-168 292-222 390-104C454-26 380 98 224 108C132 114 58 58 18-4Z" fill="url(#wingB)"/>
+      <path d="M-28 18C-118 68-168 174-136 254C-58 236-16 154 2 66Z" fill="url(#wingA)"/>
+      <path d="M28 18C118 68 168 174 136 254C58 236 16 154-2 66Z" fill="url(#wingB)"/>
+    </g>
+    <g opacity="0.82">
+      <rect x="-12" y="-28" width="24" height="142" rx="12" fill="url(#body)"/>
+      <circle cy="-58" r="34" fill="#252640"/>
+      <path d="M-10-82C-44-116-68-124-92-118" stroke="#252640" stroke-width="8" stroke-linecap="round"/>
+      <path d="M10-82C44-116 68-124 92-118" stroke="#252640" stroke-width="8" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Harmonizing butterflies follow the staff. -->
+  <g transform="translate(180 820) rotate(-20) scale(.52)">
+    <path d="M-10-4C-84-118-205-145-250-62C-274-18-220 64-118 66C-58 68-24 34-10-4Z" fill="url(#wingA)"/>
+    <path d="M10-4C84-118 205-145 250-62C274-18 220 64 118 66C58 68 24 34 10-4Z" fill="url(#wingB)"/>
+    <rect x="-7" y="-18" width="14" height="86" rx="7" fill="url(#body)"/>
+  </g>
+
+  <g transform="translate(710 760) rotate(18) scale(.46)">
+    <path d="M-10-4C-84-118-205-145-250-62C-274-18-220 64-118 66C-58 68-24 34-10-4Z" fill="url(#wingB)"/>
+    <path d="M10-4C84-118 205-145 250-62C274-18 220 64 118 66C58 68 24 34 10-4Z" fill="url(#wingA)"/>
+    <rect x="-7" y="-18" width="14" height="86" rx="7" fill="url(#body)"/>
+  </g>
+
+  <g transform="translate(610 1250) rotate(24) scale(.36)">
+    <path d="M-10-4C-84-118-205-145-250-62C-274-18-220 64-118 66C-58 68-24 34-10-4Z" fill="url(#wingA)"/>
+    <path d="M10-4C84-118 205-145 250-62C274-18 220 64 118 66C58 68 24 34 10-4Z" fill="url(#wingB)"/>
+    <rect x="-7" y="-18" width="14" height="86" rx="7" fill="url(#body)"/>
+  </g>
+
+  <g transform="translate(210 1370) rotate(-14) scale(.30)">
+    <path d="M-10-4C-84-118-205-145-250-62C-274-18-220 64-118 66C-58 68-24 34-10-4Z" fill="url(#wingB)"/>
+    <path d="M10-4C84-118 205-145 250-62C274-18 220 64 118 66C58 68 24 34 10-4Z" fill="url(#wingA)"/>
+    <rect x="-7" y="-18" width="14" height="86" rx="7" fill="url(#body)"/>
+  </g>
+
+  <!-- Musical notes and soft rhythm dots. -->
+  <g fill="#252640" opacity="0.25">
+    <circle cx="250" cy="180" r="7"/><circle cx="690" cy="250" r="7"/>
+    <circle cx="760" cy="930" r="6"/><circle cx="130" cy="1180" r="6"/>
+  </g>
+  <g fill="#252640" opacity="0.32">
+    <path d="M760 970V884C760 870 772 860 786 860V946C786 960 774 970 760 970Z"/>
+    <ellipse cx="744" cy="970" rx="18" ry="12" transform="rotate(-18 744 970)"/>
+    <path d="M150 1280V1194C150 1180 162 1170 176 1170V1256C176 1270 164 1280 150 1280Z"/>
+    <ellipse cx="134" cy="1280" rx="18" ry="12" transform="rotate(-18 134 1280)"/>
+  </g>
+</svg>
